@@ -1,0 +1,13 @@
+{
+  "name": "my-lrclib-lyrics",
+  "displayName": "我的 LRCLIB 歌词源",
+  "version": "1.0.0",
+  "description": "通过公开 LRCLIB 获取同步/纯文本歌词",
+  "author": "Hack",
+  "homepage": "https://github.com/ia3538570-netizen/my-mornye.git",
+  "permissions": {
+    "network": ["lrclib.net"],
+    "storage": true
+  },
+  "type": ["lyrics_provider"]
+}
